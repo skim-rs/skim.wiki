@@ -1,0 +1,1 @@
+Welcome to Skim's wiki
