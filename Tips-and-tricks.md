@@ -2,6 +2,15 @@
 
 ## ZSH
 
+### Use [fzf-tab](https://github.com/Aloxaf/fzf-tab) with skim
+
+Install fzf-tab, then add this to your `zshrc`:
+```zsh
+zstyle ':fzf-tab:*' use-fzf-default-opts yes
+zstyle ':fzf-tab:*' fzf-command sk
+zstyle ':fzf-tab:*' fzf-flags --bind=enter:'accept(enter)' --bind='/':'accept(/)' --bind='alt-enter':'accept(alt-enter)'
+```
+
 ### Custom grep widget (by @balta2ar)
 
 ```zsh
